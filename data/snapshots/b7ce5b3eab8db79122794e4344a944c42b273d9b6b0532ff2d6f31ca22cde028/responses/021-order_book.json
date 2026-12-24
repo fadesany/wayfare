@@ -1,0 +1,112 @@
+{
+  "bids": [
+    {
+      "price_r": {
+        "n": 10000000,
+        "d": 560249
+      },
+      "price": "17.8492063",
+      "amount": "60.7911750"
+    },
+    {
+      "price_r": {
+        "n": 6548,
+        "d": 367
+      },
+      "price": "17.8419619",
+      "amount": "1249.9999988"
+    },
+    {
+      "price_r": {
+        "n": 3759,
+        "d": 211
+      },
+      "price": "17.8151659",
+      "amount": "2499.9999989"
+    },
+    {
+      "price_r": {
+        "n": 4541,
+        "d": 258
+      },
+      "price": "17.6007752",
+      "amount": "9999.9999990"
+    },
+    {
+      "price_r": {
+        "n": 1,
+        "d": 2147483647
+      },
+      "price": "0.0000000",
+      "amount": "0.0000002"
+    }
+  ],
+  "asks": [
+    {
+      "price_r": {
+        "n": 312500,
+        "d": 17463
+      },
+      "price": "17.8949780",
+      "amount": "5.6234310"
+    },
+    {
+      "price_r": {
+        "n": 59561,
+        "d": 3328
+      },
+      "price": "17.8969351",
+      "amount": "75.0000000"
+    },
+    {
+      "price_r": {
+        "n": 166888,
+        "d": 9311
+      },
+      "price": "17.9237461",
+      "amount": "150.0000000"
+    },
+    {
+      "price_r": {
+        "n": 66658,
+        "d": 3675
+      },
+      "price": "18.1382313",
+      "amount": "600.0000000"
+    },
+    {
+      "price_r": {
+        "n": 10000,
+        "d": 63
+      },
+      "price": "158.7301587",
+      "amount": "22.1114698"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 2799
+      },
+      "price": "1786.3522687",
+      "amount": "16.0000000"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 317
+      },
+      "price": "15772.8706625",
+      "amount": "8.0000000"
+    }
+  ],
+  "base": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "USDC",
+    "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+  },
+  "counter": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "ZARZ",
+    "asset_issuer": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U"
+  }
+}
